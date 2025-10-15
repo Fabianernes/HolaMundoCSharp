@@ -1,0 +1,14 @@
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\bin\Debug\net8.0\HolaMundo.exe
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\bin\Debug\net8.0\HolaMundo.deps.json
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\bin\Debug\net8.0\HolaMundo.runtimeconfig.json
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\bin\Debug\net8.0\HolaMundo.dll
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\bin\Debug\net8.0\HolaMundo.pdb
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\HolaMundo.GeneratedMSBuildEditorConfig.editorconfig
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\HolaMundo.AssemblyInfoInputs.cache
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\HolaMundo.AssemblyInfo.cs
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\HolaMundo.csproj.CoreCompileInputs.cache
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\HolaMundo.dll
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\refint\HolaMundo.dll
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\HolaMundo.pdb
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\HolaMundo.genruntimeconfig.cache
+F:\Fabian\Documentos\ESTUDIO .NET\HolaMundo\obj\Debug\net8.0\ref\HolaMundo.dll
